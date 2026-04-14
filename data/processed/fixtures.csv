@@ -1,0 +1,41 @@
+fixture_id,date,round,status,home_team,away_team,home_goals,away_goals,ht_home,ht_away,venue,is_home,venue_label,samp_goals,opp_goals,opponent,result,points,gd,match_no,cum_pts,rolling5
+1234635,2024-08-18,Regular Season - 1,FT,Frosinone,Sampdoria,2,2,1.0,0.0,Stadio Benito Stirpe,False,Away,2,2,Frosinone,D,1.0,0,1.0,1.0,1.0
+1234646,2024-08-24,Regular Season - 2,FT,Sampdoria,Reggiana,0,1,0.0,0.0,Stadio Comunale Luigi Ferraris,True,Home,0,1,Reggiana,L,0.0,-1,2.0,1.0,0.5
+1234659,2024-08-27,Regular Season - 3,FT,Salernitana,Sampdoria,3,2,1.0,2.0,Stadio Arechi,False,Away,2,3,Salernitana,L,0.0,-1,3.0,1.0,0.3333333333333333
+1234666,2024-08-31,Regular Season - 4,FT,Sampdoria,Bari,0,0,0.0,0.0,Stadio Comunale Luigi Ferraris,True,Home,0,0,Bari,D,1.0,0,4.0,2.0,0.5
+1234675,2024-09-15,Regular Season - 5,FT,Cosenza,Sampdoria,2,1,1.0,0.0,Stadio San Vito-Luigi Marulla,False,Away,1,2,Cosenza,L,0.0,-1,5.0,2.0,0.4
+1234688,2024-09-21,Regular Season - 6,FT,Sampdoria,Sudtirol,1,0,1.0,0.0,Stadio Comunale Luigi Ferraris,True,Home,1,0,Sudtirol,W,3.0,1,6.0,5.0,0.8
+1234696,2024-09-29,Regular Season - 7,FT,Modena,Sampdoria,1,3,0.0,0.0,Stadio Alberto Braglia,False,Away,3,1,Modena,W,3.0,2,7.0,8.0,1.4
+1234707,2024-10-04,Regular Season - 8,FT,Sampdoria,Juve Stabia,1,2,1.0,0.0,Stadio Comunale Luigi Ferraris,True,Home,1,2,Juve Stabia,L,0.0,-1,8.0,8.0,1.4
+1234713,2024-10-20,Regular Season - 9,FT,Cesena,Sampdoria,3,5,2.0,2.0,Orogel Stadium-Dino Manuzzi,False,Away,5,3,Cesena,W,3.0,2,9.0,11.0,1.8
+1234727,2024-10-27,Regular Season - 10,FT,Sampdoria,Mantova,1,0,0.0,0.0,Stadio Comunale Luigi Ferraris,True,Home,1,0,Mantova,W,3.0,1,10.0,14.0,2.4
+1234732,2024-10-30,Regular Season - 11,FT,Cittadella,Sampdoria,0,0,0.0,0.0,Stadio Pier Cesare Tombolato,False,Away,0,0,Cittadella,D,1.0,0,11.0,15.0,2.0
+1234747,2024-11-03,Regular Season - 12,FT,Sampdoria,Brescia,0,1,0.0,0.0,Stadio Comunale Luigi Ferraris,True,Home,0,1,Brescia,L,0.0,-1,12.0,15.0,1.4
+1234756,2024-11-09,Regular Season - 13,FT,Pisa,Sampdoria,3,0,1.0,0.0,Arena Garibaldi - Stadio Romeo Anconetani,False,Away,0,3,Pisa,L,0.0,-3,13.0,15.0,1.4
+1234767,2024-11-24,Regular Season - 14,FT,Palermo,Sampdoria,1,1,1.0,1.0,Stadio Renzo Barbera,False,Away,1,1,Palermo,D,1.0,0,14.0,16.0,1.0
+1234778,2024-11-30,Regular Season - 15,FT,Sampdoria,Catanzaro,3,3,1.0,0.0,Stadio Comunale Luigi Ferraris,True,Home,3,3,Catanzaro,D,1.0,0,15.0,17.0,0.6
+1234788,2024-12-08,Regular Season - 16,FT,Sassuolo,Sampdoria,5,1,2.0,0.0,MAPEI Stadium - Città del Tricolore,False,Away,1,5,Sassuolo,L,0.0,-4,16.0,17.0,0.4
+1234798,2024-12-14,Regular Season - 17,FT,Sampdoria,Spezia,0,0,0.0,0.0,Stadio Comunale Luigi Ferraris,True,Home,0,0,Spezia,D,1.0,0,17.0,18.0,0.6
+1234804,2024-12-22,Regular Season - 18,FT,Cremonese,Sampdoria,1,1,0.0,1.0,Stadio Giovanni Zini,False,Away,1,1,Cremonese,D,1.0,0,18.0,19.0,0.8
+1234817,2024-12-26,Regular Season - 19,FT,Sampdoria,Carrarese,1,1,0.0,1.0,Stadio Comunale Luigi Ferraris,True,Home,1,1,Carrarese,D,1.0,0,19.0,20.0,0.8
+1234828,2024-12-29,Regular Season - 20,FT,Sampdoria,Pisa,0,1,0.0,0.0,Stadio Comunale Luigi Ferraris,True,Home,0,1,Pisa,L,0.0,-1,20.0,20.0,0.6
+1234830,2025-01-12,Regular Season - 21,FT,Brescia,Sampdoria,1,1,0.0,1.0,Stadio Mario Rigamonti,False,Away,1,1,Brescia,D,1.0,0,21.0,21.0,0.8
+1234848,2025-01-17,Regular Season - 22,FT,Sampdoria,Cesena,1,2,1.0,1.0,Stadio Comunale Luigi Ferraris,True,Home,1,2,Cesena,L,0.0,-1,22.0,21.0,0.6
+1234856,2025-01-25,Regular Season - 23,FT,Mantova,Sampdoria,2,2,0.0,2.0,Stadio Danilo Martelli,False,Away,2,2,Mantova,D,1.0,0,23.0,22.0,0.6
+1234867,2025-02-01,Regular Season - 24,FT,Sampdoria,Cosenza,1,0,1.0,0.0,Stadio Comunale Luigi Ferraris,True,Home,1,0,Cosenza,W,3.0,1,24.0,25.0,1.0
+1234878,2025-02-08,Regular Season - 25,FT,Sampdoria,Modena,1,0,1.0,0.0,Stadio Comunale Luigi Ferraris,True,Home,1,0,Modena,W,3.0,1,25.0,28.0,1.6
+1234889,2025-02-15,Regular Season - 26,FT,Sudtirol,Sampdoria,2,1,1.0,1.0,Stadio Marco Druso,False,Away,1,2,Sudtirol,L,0.0,-1,26.0,28.0,1.4
+1234898,2025-02-21,Regular Season - 27,FT,Sampdoria,Sassuolo,0,0,0.0,0.0,Stadio Comunale Luigi Ferraris,True,Home,0,0,Sassuolo,D,1.0,0,27.0,29.0,1.6
+1234900,2025-03-02,Regular Season - 28,FT,Bari,Sampdoria,1,1,0.0,1.0,Stadio Comunale San Nicola,False,Away,1,1,Bari,D,1.0,0,28.0,30.0,1.6
+1234917,2025-03-08,Regular Season - 29,FT,Sampdoria,Palermo,1,1,1.0,1.0,Stadio Comunale Luigi Ferraris,True,Home,1,1,Palermo,D,1.0,0,29.0,31.0,1.2
+1234928,2025-03-16,Regular Season - 30,FT,Reggiana,Sampdoria,2,2,1.0,0.0,MAPEI Stadium - Città del Tricolore,False,Away,2,2,Reggiana,D,1.0,0,30.0,32.0,0.8
+1234937,2025-03-29,Regular Season - 31,FT,Sampdoria,Frosinone,0,3,0.0,0.0,Stadio Comunale Luigi Ferraris,True,Home,0,3,Frosinone,L,0.0,-3,31.0,32.0,0.8
+1234948,2025-04-06,Regular Season - 32,FT,Spezia,Sampdoria,2,0,0.0,0.0,Stadio Alberto Picco,False,Away,0,2,Spezia,L,0.0,-2,32.0,32.0,0.6
+1234959,2025-04-12,Regular Season - 33,FT,Sampdoria,Cittadella,1,0,0.0,0.0,Stadio Comunale Luigi Ferraris,True,Home,1,0,Cittadella,W,3.0,1,33.0,35.0,1.0
+1234972,2025-04-25,Regular Season - 35,FT,Carrarese,Sampdoria,1,0,1.0,0.0,Stadio dei Marmi,False,Away,0,1,Carrarese,L,0.0,-1,34.0,35.0,0.8
+1234987,2025-05-01,Regular Season - 36,FT,Sampdoria,Cremonese,0,0,0.0,0.0,Stadio Comunale Luigi Ferraris,True,Home,0,0,Cremonese,D,1.0,0,35.0,36.0,0.8
+1234993,2025-05-04,Regular Season - 37,FT,Catanzaro,Sampdoria,2,2,1.0,1.0,Stadio Nicola Ceravolo,False,Away,2,2,Catanzaro,D,1.0,0,36.0,37.0,1.0
+1235007,2025-05-09,Regular Season - 38,FT,Sampdoria,Salernitana,1,0,1.0,0.0,Stadio Comunale Luigi Ferraris,True,Home,1,0,Salernitana,W,3.0,1,37.0,40.0,1.6
+1234962,2025-05-13,Regular Season - 34,FT,Juve Stabia,Sampdoria,0,0,0.0,0.0,Stadio Comunale Romeo Menti,False,Away,0,0,Juve Stabia,D,1.0,0,38.0,41.0,1.2
+1375442,2025-06-15,Relegation Play-offs - Final,FT,Sampdoria,Salernitana,2,0,1.0,0.0,Stadio Comunale Luigi Ferraris,True,Home,2,0,Salernitana,W,3.0,2,39.0,44.0,1.8
+1375441,2025-06-22,Relegation Play-offs - Final,AWD,Salernitana,Sampdoria,0,3,,,Stadio Arechi,False,Away,3,0,Salernitana,,,3,,,

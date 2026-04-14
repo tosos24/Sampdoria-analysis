@@ -1,0 +1,27 @@
+player_id,player,nationality,age,position,appearances,minutes,goals,assists,shots_total,shots_on,yellow,red,rating
+14867,S. Vulikić,Croatia,24,Defender,3,270,0,0,0,0,1,0,6.633333
+31136,S. Romagnoli,Italy,35,Defender,11,743,0,0,4,2,2,0,7.250000
+31996,G. Sibilli,Italy,29,Midfielder,13,968,2,2,12,4,5,0,6.958823
+56275,P. Beruatto,Italy,27,Defender,18,719,0,0,6,3,1,0,6.720000
+91527,L. Benedetti,Italy,25,Midfielder,25,1137,0,1,7,2,5,0,6.604545
+281191,F. Abiuso,Italy,22,Attacker,21,710,2,1,16,7,1,0,6.713333
+322954,S. Giordano,Italy,24,Defender,5,165,0,0,2,0,0,0,6.514285
+341826,S. Leonardi,Italy,20,Attacker,5,70,1,0,0,0,1,0,6.375000
+408635,E. Akinsanmiro,Nigeria,21,Midfielder,29,1257,1,0,12,7,4,0,6.732142
+15281,N. Ioannou,Cyprus,30,Defender,24,1520,2,1,9,3,5,1,6.790000
+30392,S. Ghidotti,Italy,25,Goalkeeper,9,722,0,0,0,0,0,0,7.466666
+30446,A. Ferrari,Italy,31,Defender,9,675,0,1,0,0,3,0,7.150000
+30546,A. Cragno,Italy,31,Goalkeeper,14,1260,0,0,0,0,3,0,6.922222
+30635,M. Coda,Italy,37,Attacker,30,1720,6,2,40,19,1,0,6.810714
+30747,F. Depaoli,Italy,28,Defender,33,2066,4,2,20,13,9,0,6.862962
+31040,M. Curto,Italy,26,Defender,14,1122,0,0,3,2,3,0,6.827272
+31062,A. La Gumina,Italy,29,Attacker,9,269,0,0,3,2,0,0,6.600000
+31730,L. Venuti,Italy,30,Defender,30,1668,2,1,10,2,4,0,6.844000
+31751,G. Altare,Italy,27,Defender,9,736,0,0,4,1,1,0,7.000000
+56193,A. Bellemo,Italy,30,Midfielder,22,1365,1,1,6,2,6,0,6.794736
+161973,N. Sekulov,Italy,23,Attacker,16,383,1,0,4,1,1,0,6.500000
+162501,A. Riccio,Italy,23,Defender,27,1736,1,0,6,3,7,1,6.830000
+329401,Gerard Yepes,Spain,23,Midfielder,30,1456,0,0,10,4,3,0,7.040000
+333033,D. Veroli,Italy,22,Defender,14,1096,1,1,4,3,1,0,7.116666
+336555,Estanis,Spain,22,Attacker,9,297,0,0,6,1,0,0,6.750000
+350078,P. Vismara,Italy,22,Goalkeeper,10,751,0,0,0,0,0,0,6.711111
